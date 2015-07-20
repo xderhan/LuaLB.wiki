@@ -20,7 +20,7 @@
   * [MPICH](http://www-unix.mcs.anl.gov/mpi/mpich1/) (optional for parallel version)
 
 
-To build the software, please see [the installation page](http://code.google.com/p/lualb/wiki/Installation).
+To build the software, please see [the installation page](https://github.com/xderhan/lualb/wiki/Installation).
 
 
 
